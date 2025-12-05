@@ -271,8 +271,7 @@ JSON says:       "cameraFile": "camera.json"  ← Correct!
 
 1. Check `cleo_redux.log` for errors
 2. Verify folder and file names match exactly
-3. Validate JSON at [jsonlint.com](https://jsonlint.com/)
-4. Double-check file paths
+3. Double-check file paths
 
 ---
 
