@@ -89,22 +89,7 @@ PAUSE | Pause current dance
 STOP | Stop and exit dance
 RESUME | Continue paused dance
 
-
 <h2>🛠️ Configuration</h2>
-<h3>First Time Setup</h3>
-<p>On first launch, Dance Loader will create <code>userConfig.ini</code> with default settings. You can:</p>
-<ol>
-<li>Open the menu (<strong>F4</strong>)</li>
-<li>Click <strong>Settings</strong> button</li>
-<li>Customize:
-<ul>
-<li>Progress bar position and colors</li>
-<li>Pause text display</li>
-<li>Selected item color</li>
-<li>UI theme</li>
-</ul>
-</li>
-</ol>
 <h3>Themes</h3>
 <p>Dance Loader includes 30+ built-in themes:</p>
 <ul>
