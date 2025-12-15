@@ -384,7 +384,7 @@ FULL INSTALL:
 If you don't have v1.0, download the full package instead.
 
 ===============================================
-
+```
 ## 📊 Optimization tips:
 - Compress MP3 to 192-256 kbps (320 only if needed)
 - Optimize JSON (remove unnecessary decimals)
