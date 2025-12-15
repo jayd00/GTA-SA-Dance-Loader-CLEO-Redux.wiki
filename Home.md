@@ -157,11 +157,9 @@ RESUME | Continue paused dance
 <h2>🎉 Enjoy!</h2>
 <p>You're all set! Press <strong>F4</strong> in-game and start dancing!</p>
 <hr>
-<p><strong>Version:</strong> 3.0<br>
 <strong>Created by:</strong> J16D<br>
-<strong>License:</strong> Free for personal use</p></body></html><!--EndFragment-->
 </body>
-</html># Dance Loader - Installation Guide
+
 
 ## 📋 Requirements
 
@@ -220,7 +218,7 @@ GTA San Andreas/
 │   │   ├── ProgressBar.js
 │   │   ├── sa_ide.js
 │   │   └── title.jpg
-
+│   └── cleo_redux.log
 ├── cleo_redux.asi
 └── [other game files]
 ```
@@ -261,7 +259,6 @@ Dance animations require IFP files to be placed in your GTA modloader:
 | **RESUME** | Continue paused dance |
 
 ## 🛠️ Configuration
-
 
 ### Themes
 
@@ -334,6 +331,4 @@ You're all set! Press **F4** in-game and start dancing!
 
 ---
 
-
-**Created by:** J16D
-
+**Created by:** J16D  
