@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Adding New Dances - Complete Guide</h1>
 <h2>📁 Required Files</h2>
 <p>To add a new dance, you need <strong>3 types of files</strong>:</p>
 <ol>
