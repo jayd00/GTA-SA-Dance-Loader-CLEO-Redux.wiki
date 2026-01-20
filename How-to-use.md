@@ -129,6 +129,8 @@ Dance Loader includes **over 30 built-in themes** to customize the interface app
 
 Configure the progress bar appearance and behavior.
 
+![Progress Bar](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface6.png)
+
 **Enable Progress Bar** - Toggle visibility of the progress bar during playback
 
 **Display track progress time** - Show/hide the elapsed time text
@@ -168,16 +170,20 @@ All changes are saved by pressing the SAVE button in the `userConfig.ini` file.
 
 Configure the "PAUSED" text that appears when animation is paused.
 
-**Enabled** - Toggle pause text visibility
-**Position X** - Horizontal text position (0-640)
-**Position Y** - Vertical text position (0-448)
-**Scale X** - Horizontal text scaling
-**Scale Y** - Vertical text scaling
-**Color** (RGBA) - Text color controls
+![Pause Text](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface7.png)
+
+**Enabled** - Toggle pause text visibility  
+**Position X** - Horizontal text position (0-640)  
+**Position Y** - Vertical text position (0-448)  
+**Scale X** - Horizontal text scaling  
+**Scale Y** - Vertical text scaling  
+**Color** (RGBA) - Text color controls  
 
 ## Animation-Specific Settings
 
 Click on any animation in the list while the animation is NOT playing to view its specific settings.
+
+![Settings Anims](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface1.png)
 
 ### Per-Animation Properties
 
@@ -189,24 +195,17 @@ Each animation has its own configuration stored in its respective `.ini` file:
 
 - **Camera File Selection** - Choose from available camera angles (dropdown list)
 - **Camera Offset X/Y/Z** - Fine-tune camera position
-- **Camera Look Offset X/Y/Z** - Adjust camera target point
 - **Camera FOV** - Field of view adjustment
 
-**Audio Settings:**
-
-- **Audio Delay** - Delay in milliseconds before music starts
-- **Audio Volume** - Volume level (0-100)
-
-All per-animation settings are automatically saved to the animation's `.ini` file (e.g., `Maniac.ini`, `ShakeIt.ini`).
+All per-animation settings are saved to the animation's `.ini` file (e.g., `Maniac.ini`, `ShakeIt.ini`).
 
 ## Keyboard Controls
 
 - **F4** - Toggle menu visibility
-- **ESC** - Close menu (when open)
 
 ## Tips and Tricks
 
-**Multiple Camera Angles:** Many animations include multiple camera files. Experiment with different camera angles to find your favorite view.
+**Multiple Cameras:** Experiment with different cameras to find your favorite.
 **Custom Positioning:** Adjust progress bar and pause text positions to avoid overlapping with game HUD elements.
 **Performance:** If experiencing lag, try closing the menu while animations play (press F4).
 **Theme Matching:** Choose themes that match your game's visual mods for a cohesive experience.
