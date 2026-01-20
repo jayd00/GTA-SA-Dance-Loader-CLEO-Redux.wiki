@@ -256,7 +256,7 @@ Share your creations with the community:
 
 1. Upload to GTA modding sites (GTAInside, GTAForums, etc.)
 2. Share on social media with #DanceLoaderGTA
-3. Credit J16D and link to the original Dance Loader
+3. Credit J16D(me) and link to the original Dance Loader
 4. Consider sharing your camera work techniques
 
 ## Support
