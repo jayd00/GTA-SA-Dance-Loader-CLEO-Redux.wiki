@@ -265,5 +265,5 @@ If you encounter issues creating or distributing dances:
 
 - Check the [How to Use](How-to-Use) guide for feature details
 - Review existing dance folders for reference
-- Visit J16D's [YouTube channel](https://www.youtube.com/j16d) for tutorials
+- Visit my [YouTube channel](https://www.youtube.com/j16d)
 - Support the project on [Patreon](https://www.patreon.com/c/J16D)
