@@ -6,7 +6,7 @@ This guide explains how to use Dance Loader in-game, including all interface fea
 
 Press **F4** at any time during gameplay to open the Dance Loader menu.
 
-![Main Menu](../docs/images/main.png)
+![Main Menu](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/main.png)
 
 ## Main Interface
 
@@ -23,7 +23,7 @@ At the top of the animation list, you'll find category tabs:
 
 Click on any tab to switch between categories. Each category displays its own set of animations.
 
-![Category Tabs](../docs/images/interface8.png)
+![Category Tabs](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface8.png)
 
 #### 2. Animation List
 
@@ -80,7 +80,7 @@ At the bottom of the menu, click the **Settings** button to open the General Set
 
 When enabled, a progress bar appears at the bottom of the screen during playback.
 
-![Progress Bar](../docs/images/interface6.png)
+![Progress Bar](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface6.png)
 
 The progress bar displays:
 
@@ -92,15 +92,17 @@ The progress bar displays:
 
 Click the **Settings** button in the main menu to access general configuration.
 
-![General Settings](../docs/images/interface8.png)
+![General Settings](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/interface5.png)
 
 ### Themes Section
 
 Dance Loader includes **over 30 built-in themes** to customize the interface appearance.
 
-![Theme Selection GTA](../docs/images/theme1.png)
+![Theme Selection glamourPink](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/theme3.png)
 
-![Theme Selection Black Myth](../docs/images/theme2.png)
+![Theme Selection redDark](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/theme6.png)
+
+![Theme Selection Witcher](https://raw.githubusercontent.com/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/main/docs/images/theme9.png)
 
 #### Available Themes:
 
