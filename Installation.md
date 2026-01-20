@@ -9,6 +9,7 @@ Before installing Dance Loader, ensure you have the following:
 1. **GTA San Andreas v1.0** (US version)
 2. **CLEO Redux 1.4.2** or higher - [Download here](https://re.cleo.li/)
 3. **ImGuiRedux** - [Download here](https://github.com/user-grinch/ImGuiRedux)
+4. **CLEO+ v1.2.0** [Download here](https://www.mixmods.com.br/2023/10/cleoplus/)
 
 ## Installation Steps
 
