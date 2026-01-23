@@ -10,5 +10,6 @@ A comprehensive dance animation system for GTA San Andreas with synchronized mus
 - **[How to Use](../wiki/How-to-Use)** - Complete interface and controls guide
 - **[Distribute Your Dances](../wiki/Distribute-Dances)** - Create and share custom animations
 - **[Custom Themes](../wiki/Custom-Themes)** - Add your own UI themes
+- **[] ()
 
 Welcome to the GTA-SA-Dance-Loader-CLEO-Redux wiki!
