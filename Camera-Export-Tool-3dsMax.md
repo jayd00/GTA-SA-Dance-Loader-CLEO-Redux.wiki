@@ -1,6 +1,6 @@
 # Camera Export Tool
 
-![MMD Camera JSON Tool Interface](https://raw.githubusercontent.com/wiki/jayd00/GTA-SA-Dance-Loader-CLEO-Redux/MMD_Camera_JSON_Tool.png)
+![MMD Camera JSON Tool Interface](https://github.com/jayd00/MMD_Camera_JSON_Tool_3dsMax/blob/main/MMD_Camera_JSON_Tool.png)
 
 Script for **3ds Max 2024** to export camera animations to JSON format for the **Dance Loader** in CLEO Redux (GTA San Andreas).
 
